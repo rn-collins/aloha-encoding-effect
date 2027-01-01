@@ -23,7 +23,7 @@ export default function Privacy(){return <><Head>
 <p>The four ratings you set on the hypothesis canvas live in the page’s own memory in the open tab. They are never written to local storage, never attached to an identifier, and never sent anywhere. Closing or refreshing the tab returns every dimension to its starting value. The prompt total and the interpretation line beneath it are computed in the page as you click, which means the canvas works identically with a network connection or without one. I never see which screen world you had in mind or what total you produced.</p>
 
 <h2>Contact</h2>
-<p>The site links to email and LinkedIn rather than embedding a form, so nothing you write passes through this domain on its way to me. Mail reaches a Northeastern University mailbox and is governed by that provider’s terms and retention schedule. Please keep confidential, privileged, health, student-record, and client information out of those channels.</p>
+<p>The site links to LinkedIn rather than embedding a form, so nothing you write passes through this domain on its way to me. Mail reaches a Northeastern University mailbox and is governed by that provider’s terms and retention schedule. Please keep confidential, privileged, health, student-record, and client information out of those channels.</p>
 
 <h2>Hosting and measurement</h2>
 <p>The site is hosted on Vercel. Ordinary request data — IP address, user agent, requested path, and timestamp — is processed to serve the page, secure it, and keep it available. Two first-party scripts load from this domain: Vercel Web Analytics, which counts page views without cookies and without following visitors between sites, and Vercel Speed Insights, which reports Core Web Vitals such as loading and interaction timing. Both give me aggregate numbers. Neither is configured with a user identifier, and neither builds a profile of an individual reader.</p>
@@ -36,7 +36,7 @@ export default function Privacy(){return <><Head>
 <p>Citations in the evidence ledger point to <code>doi.org</code>, which redirects to the publisher holding each paper, and the footer links to LinkedIn. Once you follow one, that destination’s own policy applies. The site sends a Referrer-Policy of <code>strict-origin-when-cross-origin</code>, so those destinations learn that a visitor came from this origin without receiving the full path.</p>
 
 <h2>Access, correction, and deletion</h2>
-<p>Because the site stores nothing about you, there is no record to export, amend, or erase. Requests of that kind, and corrections to the research note itself, go to <a href="mailto:collins.ra@northeastern.edu">collins.ra@northeastern.edu</a>.</p>
+<p>Because the site stores nothing about you, there is no record to export, amend, or erase. Requests of that kind, and corrections to the research note itself, go to <a href="https://www.linkedin.com/in/rn-collins/">LinkedIn</a>.</p>
 
 <h2>Changes to this notice</h2>
 <p>Any material change to what the site processes updates the reviewed date at the top of this page, so the date is a reliable indicator of when these statements were last checked against the deployed build.</p>
